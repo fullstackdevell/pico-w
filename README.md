@@ -8,7 +8,7 @@ hw.py: These files are my homework solutions. They contain the code I developed 
 I'll only be providing detailed descriptions and explanations in this README for the hw files, as these are my direct contributions and solutions to the course material.
 
 ## lesson 1 Write Your First Program for Absolute Beginners
-[`hw1.py`](https://github.com/fullstackdevell/pico-w/blob/main/lesson%201/hw1.py)
+[`hw1.py`](https://github.com/fullstackdevell/pico-w/blob/main/lesson%201/hw1_led_blink.py)
 This challenge explores how fast the Pico W's onboard LED can blink using myLed.toggle() and a very short delay. No external wiring or pinout diagram is needed for this lesson, as we're only using the built-in LED.
 
 ## lesson 2 Understanding and Using Breadboards
