@@ -1,4 +1,5 @@
 from machine import Pin
-redLed = Pin(15, Pin.OUT)
-redLed.value(1)
-redLed.value(0)
+
+redLED = Pin(15, Pin.OUT)
+redLED.value(1)
+redLED.value(0)
