@@ -7,5 +7,3 @@ while True:
     sleep(1)
     redLed.value(0)
     sleep(2)
-
-    
