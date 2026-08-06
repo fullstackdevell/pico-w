@@ -1,15 +1,10 @@
 from machine import Pin
 from time import sleep
-# green
+
 led1 = Pin(12, Pin.OUT)
-# yellow
 led2 = Pin(13, Pin.OUT)
-# red
 led3 = Pin(14, Pin.OUT)
-# blue
 led4 = Pin(15, Pin.OUT)
-
-
 
 while True:
     #  0
