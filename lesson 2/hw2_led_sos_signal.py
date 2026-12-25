@@ -1,48 +1,57 @@
-# Create a circuit with an external LED that blinks sos.
-
-# Morse code uses time units:
-# - A short signal (dot) lasts for 1 unit.
-# - A long signal (dash) lasts for 3 units.
-# - The pause between signals is 1 unit.
-# - The pause between letters is 3 units.
-# - The pause between words is 7 units.
-
-# In this program:
-# - 0.3 seconds is used as the short unit.
-# - 0.6 seconds is used for the long signal.
-# - The SOS pattern is repeated continuously.
-
-# s - 3 short
-# o - 3 long
-# s - 3 short
-
+# Create a circuit with an external LED that flashes SOS in Morse code.
 from machine import Pin
 from time import sleep
 
+# Set up the external red LED on GPIO pin 15.
 redLed = Pin(15, Pin.OUT)
 
+# Morse code is a communication system that uses short and long signals.
+# Short signals are called dots (.) and long signals are called dashes (-).
+
+# SOS is an internationally recognised distress signal.
+# It became widely used in maritime communication as a call for help.
+# It was adopted as an international distress signal in 1906.
+
+# The SOS signal consists of three dots, three dashes and three dots.
+# S = ... (three short signals)
+# O = --- (three long signals)
+# S = ... (three short signals)
+
+# In Morse code:
+# - A dot lasts for 1 time unit.
+# - A dash lasts for 3 time units.
+
+# In this program:
+# - 0.3 seconds represents 1 time unit (a dot).
+# - 0.9 seconds represents 3 time units (a dash).
+# - 0.3 seconds is used between individual signals.
+
+# The SOS signal repeats continuously,
+# with a 1.5-second pause before starting again.
+
+# Repeat the SOS signal continuously.
 while True:
 
-    # S part: 3 short blinks
+    # S: Three short blinks (dots).
     for _ in range(3):
-        redLed.value(1)  # LED on
-        sleep(0.3)       # Short blink
-        redLed.value(0)  # LED off
-        sleep(0.3)       # Short pause
+        redLed.value(1)
+        sleep(0.3)
+        redLed.value(0)
+        sleep(0.3)
 
-    # O part: 3 long blinks
+    # O: Three long blinks (dashes).
     for _ in range(3):
-        redLed.value(1)  # LED on
-        sleep(0.6)       # Long blink
-        redLed.value(0)  # LED off
-        sleep(0.6)       # Long pause
+        redLed.value(1)
+        sleep(0.9)
+        redLed.value(0)
+        sleep(0.3)
 
-    # S part: 3 short blinks
+    # S: Three short blinks (dots).
     for _ in range(3):
-        redLed.value(1)  # LED on
-        sleep(0.3)       # Short blink
-        redLed.value(0)  # LED off
-        sleep(0.3)       # Short pause
+        redLed.value(1)
+        sleep(0.3)
+        redLed.value(0)
+        sleep(0.3)
 
-    # Wait before repeating the entire SOS signal
-    sleep(2)
+    # Pause before repeating the SOS signal.
+    sleep(1.5)
