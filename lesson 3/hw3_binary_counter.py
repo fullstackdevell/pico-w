@@ -1,120 +1,121 @@
 from machine import Pin
 from time import sleep
 
+# Define the pins for the LEDs
 led1 = Pin(12, Pin.OUT)
 led2 = Pin(13, Pin.OUT)
 led3 = Pin(14, Pin.OUT)
 led4 = Pin(15, Pin.OUT)
 
 while True:
-    #  0
+    #0
     led1.value(0)
     led2.value(0)
     led3.value(0)
     led4.value(0)
     sleep(1)
 
-    # 1  = 0001
+    #1 = 0001
     led1.value(0)
     led2.value(0)
     led3.value(0)
     led4.value(1)
     sleep(1)
 
-    # 2  = 0010
+    #2 = 0010
     led1.value(0)
     led2.value(0)
     led3.value(1)
     led4.value(0)
     sleep(1)
 
-    # 3  = 0011
+    #3 = 0011
     led1.value(0)
     led2.value(0)
     led3.value(1)
     led4.value(1)
     sleep(1)
 
-    # 4  = 0100
+    #4 = 0100
     led1.value(0)
     led2.value(1)
     led3.value(0)
     led4.value(0)
     sleep(1)
 
-    # 5  = 0101
+    #5 = 0101
     led1.value(0)
     led2.value(1)
     led3.value(0)
     led4.value(1)
     sleep(1)
 
-    # 6  = 0110
+    #6 = 0110
     led1.value(0)
     led2.value(1)
     led3.value(1)
     led4.value(0)
     sleep(1)
 
-    # 7  = 0111
+    #7 = 0111
     led1.value(0)
     led2.value(1)
     led3.value(1)
     led4.value(1)
     sleep(1)
 
-    # 8  = 1000
+    #8 = 1000
     led1.value(1)
     led2.value(0)
     led3.value(0)
     led4.value(0)
     sleep(1)
 
-    # 9  = 1001
+    #9 = 1001
     led1.value(1)
     led2.value(0)
     led3.value(0)
     led4.value(1)
     sleep(1)
 
-    # 10 = 1010
+    #10 = 1010
     led1.value(1)
     led2.value(0)
     led3.value(1)
     led4.value(0)
     sleep(1)
 
-    # 11 = 1011
+    #11 = 1011
     led1.value(1)
     led2.value(0)
     led3.value(1)
     led4.value(1)
     sleep(1)
 
-    # 12 = 1100
+    #12 = 1100
     led1.value(1)
     led2.value(1)
     led3.value(0)
     led4.value(0)
     sleep(1)
 
-    # 13 = 1101
+    #13 = 1101
     led1.value(1)
     led2.value(1)
     led3.value(0)
     led4.value(1)
     sleep(1)
 
-    # 14 = 1110
+    #14 = 1110
     led1.value(1)
     led2.value(1)
     led3.value(1)
     led4.value(0)
     sleep(1)
 
-    # 15 = 1111
+    #15 = 1111
     led1.value(1)
     led2.value(1)
     led3.value(1)
     led4.value(1)
-    sleep(2)
+    sleep(1)
